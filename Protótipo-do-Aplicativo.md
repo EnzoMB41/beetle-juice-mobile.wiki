@@ -1,6 +1,6 @@
 # Protótipo:
 
-## Menu HOME (Primeira Tela)
+## Menu Home (Primeira Tela)
 ### Esta é a primeira tela de exibição do aplicativo onde será apresentado a sinopse junto a capa, além de quatro botões interativos
 - Configurações (representado pela engrenagem)
 - Enredo
@@ -13,7 +13,7 @@
 ## Aba Elenco (Segunda Tela)
 ### Nesta Tela, o Usuário terá acesso ao elenco principal do filme.
 ### Para alternar entre as paginas com os Atores foram adicionados os botões "Anterior" e "Posterior" representados pelos símbolos de "<" & ">".
-### Também foi adicionado um botão "Retornar" em forma de *Seta para a esquerda*
+### Também foi adicionado um botão "Retornar" em forma de *Seta para a esquerda* que por sua vez, te leva de volta para o *Menu Home*
 
 <img width="352" height="439" alt="image" src="https://github.com/user-attachments/assets/78686a38-96b1-4700-8bdb-721ebbb20ac5" />
 
