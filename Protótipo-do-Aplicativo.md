@@ -12,8 +12,8 @@
 
 ## Aba Elenco (Segunda Tela)
 ### Nesta Tela, o Usuário terá acesso ao elenco principal do filme.
-### Para alternar entre as paginas com os Atores foram adicionados os botões ***Anterior*** e **Posterior** representados pelos símbolos de "<" & ">".
-### Também foi adicionado um botão **Retornar** em forma de **Seta para a esquerda**
+### Para alternar entre as paginas com os Atores foram adicionados os botões "Anterior" e **Posterior" representados pelos símbolos de "<" & ">".
+### Também foi adicionado um botão "Retornar" em forma de *Seta para a esquerda*
 <img width="352" height="439" alt="image" src="https://github.com/user-attachments/assets/78686a38-96b1-4700-8bdb-721ebbb20ac5" />
 
 <img width="294" height="369" alt="image" src="https://github.com/user-attachments/assets/c7eaf4d2-3ce0-481f-be80-70f39bb60a26" />
@@ -23,13 +23,13 @@
 ---
 
 ## Aba Enredo (Terceira Tela)
-###
+### Nesta Tela Também está o botão de Retorno, no entanto somente ele
 <img width="292" height="373" alt="image" src="https://github.com/user-attachments/assets/becdad06-5082-43b7-8d63-6b229db7f601" />
 
 ---
 
 ## Aba Informações (Quarta Tela)
-### Retornam os botões **Anterior** e **Posterior** para visualização das paginas
+### Retornam os botões "Anterior" e "Posterior" para visualização das paginas, além do botão de Retorno
 <img width="352" height="440" alt="image" src="https://github.com/user-attachments/assets/194aa6f8-3129-40b7-9c42-b84ffc6938f5" />
 
 <img width="353" height="439" alt="image" src="https://github.com/user-attachments/assets/ff60885d-fd90-4df1-a06e-7d4c5245ca8a" />
