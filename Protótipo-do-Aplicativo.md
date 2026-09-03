@@ -12,11 +12,12 @@
 
 ## Aba Elenco (Segunda Tela)
 ### Nesta Tela, o Usuário terá acesso ao elenco principal do filme.
-### Para alternar entre as paginas com os Atores foram adicionados os botões "Anterior" e **Posterior" representados pelos símbolos de "<" & ">".
+### Para alternar entre as paginas com os Atores foram adicionados os botões "Anterior" e "Posterior" representados pelos símbolos de "<" & ">".
 ### Também foi adicionado um botão "Retornar" em forma de *Seta para a esquerda*
+
 <img width="352" height="439" alt="image" src="https://github.com/user-attachments/assets/78686a38-96b1-4700-8bdb-721ebbb20ac5" />
 
-<img width="294" height="369" alt="image" src="https://github.com/user-attachments/assets/c7eaf4d2-3ce0-481f-be80-70f39bb60a26" />
+<img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/c7eaf4d2-3ce0-481f-be80-70f39bb60a26" />
 
 <img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/13ba47d1-8a8f-42b2-bc03-6e7dfbabb625" />
 
