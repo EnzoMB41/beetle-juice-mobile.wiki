@@ -10,7 +10,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Barra superior | AppBar | title |
 | Título | Text | Filme.titulo |
@@ -31,7 +31,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Barra superior | AppBar | tituloTela |
 | Voltar | IconButton | Navigator.pop() |
@@ -45,7 +45,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Título | Text | pagina.titulo |
 | Personagens | ListView | listaPersonagens |
@@ -58,7 +58,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Título | Text | pagina.titulo |
 | Voltar | IconButton | Navigator.pop() |
@@ -78,7 +78,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Barra superior | AppBar | tituloTela |
 | Voltar | IconButton | Navigator.pop() |
@@ -97,7 +97,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Título | Text | Informacao.tituloSecao |
 | Informações | Text | Informacao.nome / Informacao.valor |
@@ -109,7 +109,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Título | Text | Informacao.tituloSecao |
 | Direção | Text | Informacao.valor |
@@ -124,7 +124,7 @@
 
 ### Widgets utilizados
 
-| Elemento | Widget | Classe/Atributo/Método |
+| Elemento | Widget | Classe |
 |---|---|---|
 | Título | Text | Informacao.tituloSecao |
 | Produção | Text | Informacao.valor |
