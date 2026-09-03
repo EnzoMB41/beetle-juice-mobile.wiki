@@ -57,9 +57,9 @@
 | Descrição | Text | Personagem.descricao |
 | Foto | Image.asset | Personagem.imagem |
 
-<img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/13ba47d1-8a8f-42b2-bc03-6e7dfbabb625" />
-
 ---
+
+<img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/13ba47d1-8a8f-42b2-bc03-6e7dfbabb625" />
 
 ### Widgets utilizados
 
