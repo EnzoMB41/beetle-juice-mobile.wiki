@@ -21,6 +21,22 @@
 | Fundo | Container | BoxDecoration |
 
 ---
+
+## exemplo do Json da página home
+
+
+```json
+{
+  "filme": {
+    "tituloOriginal": "Beetlejuice",
+    "tituloBrasil": "Os Fantasmas se Divertem",
+    "ano": "1988",
+    "poster": "poster_beetlejuice.jpg",
+    "sinopse": "Após morrerem em um acidente, Barbara e Adam se tornam fantasmas presos em sua casa. Quando uma família excêntrica se muda, eles contratam Beetlejuice, um espírito caótico, para expulsá-los. Lydia, que vê fantasmas, acaba complicando tudo."
+  }
+}
+```
+
 ---
 
 ## Aba Elenco (Segunda Tela)
@@ -74,7 +90,22 @@
 | Foto | Image.asset | Personagem.imagem |
 
 ---
+
+## exemplo do Json da página do elenco
+
+```json
+{
+  "elenco": [
+    {
+      "ator": "Michael Keaton",
+      "personagem": "Beetlejuice",
+      "descricao": "Em português: 'Besouro Suco', um trocadilho com a estrela Betelgeuse. Um espírito zombeteiro com poderes fantásticos e autointitulado 'bio-exorcista', porém trapaceiro e desagradável.",
+      "foto": "michael_keaton.jpg"
+    },
+```
+
 ---
+
 
 ## Aba Enredo (Terceira Tela)
 ### Nesta Tela Também está o botão de Retorno, no entanto somente ele
@@ -93,6 +124,18 @@
 | Fundo | Container | BoxDecoration |
 
 ---
+
+## exemplo do Json da página do enredo
+
+```json
+{
+  "enredo": {
+    "titulo": "Os Fantasmas se Divertem",
+    "texto": "<texto>."
+  }
+}
+```
+
 ---
 
 ## Aba Informações (Quarta Tela)
@@ -143,4 +186,23 @@
 | Trilha sonora | Text | Informacao.descricao |
 | Reconhecimento | Text | Informacao.descricao |
 | Rolagem | SingleChildScrollView | child |
+
+## exemplo de Json da página das informações
+
+```json
+{
+  "fichaTecnica": {
+    "tituloOriginal": "Beetlejuice",
+    "tituloBrasil": "Os Fantasmas se Divertem",
+    "dataLancamento": "30 de março de 1988",
+    "pais": "Estados Unidos",
+    "generos": ["Comédia", "Fantasia"],
+    "duracao": "1 hora e 32 minutos",
+    "classificacaoOriginal": "Livre",
+    "formato": "Filme colorido, 35 mm",
+    "proporcaoTela": "1,85:1",
+    "som": "Dolby Stereo"
+  }
+}
+```
 
