@@ -6,19 +6,33 @@
 - Enredo
 - Elenco
 - Informações
-<img width="295" height="369" alt="image" src="https://github.com/user-attachments/assets/21c4214b-132e-43aa-ba55-0f6e8ee67e26" />
+<img width="351" height="440" alt="image" src="https://github.com/user-attachments/assets/ec8fc073-fe90-45a2-8a5b-203df3bcc919" />
 
 ---
 
 ## Aba Elenco (Segunda Tela)
-### Nesta Tela, o Usuário terá acesso ao elenco principal do filme. Para alternar entre as paginas com os Atores foram adicionados os botões "Anterior" e "Posterior" representados pelos símbolos de "<" e ">".
-<img width="295" height="368" alt="image" src="https://github.com/user-attachments/assets/01a05acc-715d-4feb-82e2-71ead8a6588c" />
+### Nesta Tela, o Usuário terá acesso ao elenco principal do filme.
+### Para alternar entre as paginas com os Atores foram adicionados os botões **Anterior** e **Posterior** representados pelos símbolos de "<" & ">".
+### Também foi adicionado um botão **Retornar** em forma de **Seta para a esquerda**
+<img width="352" height="439" alt="image" src="https://github.com/user-attachments/assets/78686a38-96b1-4700-8bdb-721ebbb20ac5" />
 
 <img width="294" height="369" alt="image" src="https://github.com/user-attachments/assets/c7eaf4d2-3ce0-481f-be80-70f39bb60a26" />
 
-<img width="296" height="369" alt="image" src="https://github.com/user-attachments/assets/ffc08bea-f38c-4d7c-8a67-3261a04b2733" />
+<img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/13ba47d1-8a8f-42b2-bc03-6e7dfbabb625" />
 
 ---
 
+## Aba Enredo (Terceira Tela)
+###
 <img width="292" height="373" alt="image" src="https://github.com/user-attachments/assets/becdad06-5082-43b7-8d63-6b229db7f601" />
+
+---
+
+## Aba Informações (Quarta Tela)
+### Retornam os botões **Anterior** e **Posterior** para visualização das paginas
+<img width="352" height="440" alt="image" src="https://github.com/user-attachments/assets/194aa6f8-3129-40b7-9c42-b84ffc6938f5" />
+
+<img width="353" height="439" alt="image" src="https://github.com/user-attachments/assets/ff60885d-fd90-4df1-a06e-7d4c5245ca8a" />
+
+<img width="351" height="438" alt="image" src="https://github.com/user-attachments/assets/1bdd14d0-009d-45ae-b080-094d0961a8bd" />
 
